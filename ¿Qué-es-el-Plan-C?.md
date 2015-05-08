@@ -1,5 +1,0 @@
-La idea de Plan C se presenta como un proyecto teórico de análisis de territorio y de propuestas para la regeneración de una ciudad, Cádiz, que debe enfrentarse a un presente difícil preparándose a la vez para su futuro, para su definitiva incorporación a un contexto internacional y en una época donde nuevas tecnologías y nuevos modelos exigen una adaptación integral en beneficio de sus ciudadanos.
-
-Plan C se postula como una propuesta para promover la participación democrática ciudadana y alcanzar un desarrollo social y económico mediante la búsqueda de soluciones a corto, medio y largo plazo para los problemas que acucian a Cádiz y a su entorno.
-
-El conocimiento, la educación y el hecho cultural centralizarán el Plan C. Asimismo la sostenibilidad, el desarrollo social, la inclusión, la identidad, la diversidad, la innovación, la igualdad de oportunidades, la responsabilidad y la economía social serán los pilares sobre los que asentar las conclusiones que el Plan C pueda alcanzar para postular Cádiz y su entorno como territorio preparado para resolver su presente y afianzarse en el futuro en un contexto internacional.
