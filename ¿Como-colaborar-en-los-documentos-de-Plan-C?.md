@@ -1,0 +1,1 @@
+Toda la wiki de Plan C se encuentra de forma libre y compartida en GitHub. Cualquier ciudadano puede modificar o colaborar en su elaboración.
