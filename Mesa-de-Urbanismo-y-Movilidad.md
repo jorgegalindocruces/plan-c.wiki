@@ -23,14 +23,14 @@
 
 ##M2 VIVIENDA 
 
-Población. En las últimas dos décadas se ha producido un trasvase de población residente desde la ciudad de Cádiz al resto de la Bahía. Cadiz es la ciudad española que pierde más población en términos absolutos entre los años 2001 y 2011. Se adjuntan los datos de población realizando una comparativa entre las distintas ciudades de la Bahía de Cádiz, tomando los municipios de Cádiz, Chiclana de la Frontera, El Puerto de Santa María, Puerto Real y San Fernando. (Fig.01) y el gráfico que ilustra los datos de la tabla (Fig.02)
+1. Población. En las últimas dos décadas se ha producido un trasvase de población residente desde la ciudad de Cádiz al resto de la Bahía. Cadiz es la ciudad española que pierde más población en términos absolutos entre los años 2001 y 2011. Se adjuntan los datos de población realizando una comparativa entre las distintas ciudades de la Bahía de Cádiz, tomando los municipios de Cádiz, Chiclana de la Frontera, El Puerto de Santa María, Puerto Real y San Fernando. (Fig.01) y el gráfico que ilustra los datos de la tabla (Fig.02)
+
 Fig.01. Comparativa ciudades
-
-
 Fig.02. Comparativa ciudades gráfico
-La ciudad presenta un crecimiento vegetativo negativo. Según el último censo del INI la población menor de 20 años y la mayor de 65 es prácticamente la misma, alrededor del 18%.
-La densidad de población de la ciudad se sitúa en 10 061,07 hab./km², la mayor de Andalucía y una de las 20 mayores del Estado.
-El precio de la vivienda es de los más elevados de España. Ordenando las capitales de provincia por precio, el informe mensual de febrero de 2015 de la web pisos.com coloca a la cabeza a Donostia-San Sebastián con 4.017 euros por metro cuadrado. Le siguen Barcelona (3.125 €/m²), Bilbao (3.122 €/m²), Madrid (2.672 €/m²) y en 5º lugar con el precio de la vivienda mayor se encuentra Cádiz (2.622 €/m²). En cuanto a la Renta per cápita provincial Guipúzcoa ocupa el 2º, Madrid el 3º, Vizcaya el 4º y Barcelona el 8º, mientras que Cádiz ocupa el nº 47 de 52 provincias y ciudades autónomas.
+
+2. La ciudad presenta un crecimiento vegetativo negativo. Según el último censo del INI la población menor de 20 años y la mayor de 65 es prácticamente la misma, alrededor del 18%.
+3. La densidad de población de la ciudad se sitúa en 10 061,07 hab./km², la mayor de Andalucía y una de las 20 mayores del Estado.
+4. El precio de la vivienda es de los más elevados de España. Ordenando las capitales de provincia por precio, el informe mensual de febrero de 2015 de la web pisos.com coloca a la cabeza a Donostia-San Sebastián con 4.017 euros por metro cuadrado. Le siguen Barcelona (3.125 €/m²), Bilbao (3.122 €/m²), Madrid (2.672 €/m²) y en 5º lugar con el precio de la vivienda mayor se encuentra Cádiz (2.622 €/m²). En cuanto a la Renta per cápita provincial Guipúzcoa ocupa el 2º, Madrid el 3º, Vizcaya el 4º y Barcelona el 8º, mientras que Cádiz ocupa el nº 47 de 52 provincias y ciudades autónomas.
 Respecto a la demanda de vivienda la ciudad contaba con 4000 demandantes de vivienda registrados en el 2012. En concreto el último censo realizado por PROCASA, la empresa municipal de la vivienda, sitúa el número de demandantes de vivienda protegida en 3984.
 No existe un censo real del número de fincas vacías en la ciudad. Un reciente estudio realizado por la asociación de vecinos ´Cádiz Centro’ cifra en 128 fincas vacías solo en el Casco Histórico, que se traducen en cerca de 858 viviendas, públicas y privadas. El instituto nacional de estadística cifra en 6.874 las viviendas vacías.
 Antigüedad. El número de viviendas en primera residencia es de 46966, y en la siguiente tabla se expone su antigüedad según datos del último Censo del INE de 2011 (Fig.03). Se deduce de la tabla que la gran mayoría del parque de viviendas es del periodo anterior a 1990, siendo la década de los 70 donde se ejecutan la mayor parte de las viviendas en la ciudad.
