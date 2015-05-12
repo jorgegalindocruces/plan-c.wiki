@@ -8,9 +8,9 @@ De él se destaca que el 54,71% de la población solo posee estudios básicos y 
 
 Si esto lo unimos con los datos que presenta el informe que hace la OCDE en su [Panorama de la Educación 2014](http://estaticos.elmundo.es/documentos/2014/09/09/panorama_educacion_OCDE.pdf) es una realidad que:
 
-         a)Uno de cada cuatro de nuestra ciudadanía de entre 15 y 29 años ni estudia ni trabaja 
-         b)La mitad de entre 25 y 65 años no ha terminado ni el Bachillerato.
-         c)El 36% de los jóvenes de entre 25 y 34 años ha dejado los estudios antes de los 16 años
+a)Uno de cada cuatro de nuestra ciudadanía de entre 15 y 29 años ni estudia ni trabaja
+b)La mitad de entre 25 y 65 años no ha terminado ni el Bachillerato.
+c)El 36% de los jóvenes de entre 25 y 34 años ha dejado los estudios antes de los 16 años
 
 lo que representa, según estas cifras, que habría unos 5.000 jóvenes que ni estudian ni trabajan en nuestra ciudad y más de 60.000 personas que no tienen ni siquiera la titulación de bachiller.
 
