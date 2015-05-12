@@ -1,11 +1,12 @@
-## REALIZADO POR: Ana Rodriguez Penin, Carmen Pinedo Sánchez, Rosario Sánchez López y Carlos Gentil González
+# REALIZADO POR: Ana Rodriguez Penin, Carmen Pinedo Sánchez, Rosario Sánchez López y Carlos Gentil González
 
 ## ANÁLISIS DE DOCUMENTOS PREVIOS
 
-El censo de población de 2013 indica que Cádiz es el municipio de España que más habitantes ha perdido entre 2011 y 2012. El padrón vigente deja a Cádiz con 123.948 habitantes, lo que supone 944 (7%) menos que los inscritos en el censo anterior. 
-http://institucional.cadiz.es/node/15604
+El censo de población de 2013 indica que Cádiz es el municipio de España que más habitantes ha perdido entre 2011 y 2012. El padrón vigente deja a Cádiz con 123.948 habitantes, lo que supone 944 (7%) menos que los inscritos en el censo anterior.   http://institucional.cadiz.es/node/15604
+
 De él se destaca que el 54,71% de la población solo posee estudios básicos y tan sólo el 19,83% posee estudios superiores.
-Si además lo unimos con los datos que presenta el informe que hace la OCDE en su informe, > Panorama de la Educación 2014> , es una realidad que:
+
+Si además lo unimos con los datos que presenta el informe que hace la OCDE en su informe [Panorama de la Educación 2014](http://estaticos.elmundo.es/documentos/2014/09/09/panorama_educacion_OCDE.pdf) es una realidad que:
 a)Uno de cada cuatro chicos y chicas de entre 15 y 29 años ni estudia ni trabaja 
 b)La mitad de entre 25 y 65 años no ha terminado ni el Bachillerato.
 c)El 36% de los jóvenes de entre 25 y 34 años ha dejado los estudios antes de los 16 años
