@@ -53,7 +53,7 @@ con ello destacamos como
 
 ## COMPORTAMIENTOS que producen:
 
-1.	Percibir de la educación infantil 0-3 como “guardería” y no como desarrollo de la persona. 
+1.	Percibir la educación infantil 0-3 como “guardería” y no como desarrollo de la persona. 
 2.	Desinterés, apatía y pasotismo hacia los estudios, en una gran parte de la población en edad de estudiar.
 3.	Inhibición de las familias en la corresponsabilidad que la formación de sus hijos e hijas reclama (formación en valores, disciplina, exigencia de esfuerzo,…).
 4.	Escaso rigor de planificación en las acciones que las Administraciones implicadas en la educación desarrollan en la ciudad. 
