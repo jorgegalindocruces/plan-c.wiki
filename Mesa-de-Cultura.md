@@ -21,17 +21,17 @@ Mediante la reflexión en común de los miembros de la mesa se pretende  concret
 
 6.- Las **políticas culturales públicas** se caracterizan por:
 
-Estar de espaldas a la ciudadanía, sin claves de participación. El ciudadano no participa ni en el diseño ni en los procesos artísticos o creativos. A la ciudadanía sólo se la contempla como consumidores pasivos desde las administraciones públicas.
+* Estar de espaldas a la ciudadanía, sin claves de participación. El ciudadano no participa ni en el diseño ni en los procesos artísticos o creativos. A la ciudadanía sólo se la contempla como consumidores pasivos desde las administraciones públicas.
 
-La mayoría de los proyectos culturales públicos se contentan con unos resultados de impacto mediático, obviando o soslayando resultados culturales de calado.
+* La mayoría de los proyectos culturales públicos se contentan con unos resultados de impacto mediático, obviando o soslayando resultados culturales de calado.
 
-Hay una preocupante ausencia de planificación en el diseño, implementación y evaluación de las políticas culturales públicas.
+* Hay una preocupante ausencia de planificación en el diseño, implementación y evaluación de las políticas culturales públicas.
 
-La cultura ha sido considerada desde lo público con una visión clientelar.
+* La cultura ha sido considerada desde lo público con una visión clientelar.
 
-Hay una ausencia de objetivos encaminados a generar conocimiento y socializarlo mediante la cultura.
+* Hay una ausencia de objetivos encaminados a generar conocimiento y socializarlo mediante la cultura.
 
-Ausencia de innovación, falta de sensibilidad ante lo novedoso y emergente.
+* Ausencia de innovación, falta de sensibilidad ante lo novedoso y emergente.
 
 7.- Cádiz posee una inmensa riqueza en sus formas de expresión de la **cultura popular**, esencialmente carnaval, flamenco y cultura cofrade, con un potencial creativo alto y como seña de identidad que la caracterizan.
 
