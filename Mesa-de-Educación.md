@@ -1,4 +1,4 @@
-# REALIZADO POR: Ana Rodriguez Penin, Carmen Pinedo Sánchez, Rosario Sánchez López y Carlos Gentil González
+**Desarrollado por:** Ana Rodriguez Penin, Carmen Pinedo Sánchez, Rosario Sánchez López y Carlos Gentil González
 
 ## ANÁLISIS DE DOCUMENTOS PREVIOS
 
