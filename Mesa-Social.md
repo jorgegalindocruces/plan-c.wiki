@@ -200,7 +200,7 @@ Mayo 2015
 
 * No hay reconocimiento de la función social de la vivienda (vivienda como espacio de crecimiento y socialización de las familias).
 
-SALUD
+### SALUD
 * Eliminación de puestos de trabajo y contrataciones al mínimo (75% de jornada), incrementando el número de horas de dedicación, las cargas de trabajo o la edad del personal sanitario y facultativo, insatisfacción y desmotivación profesional, interrupción y/o limitación en la ejecución de programas y servicios...
 
 * Restricción en la prescripción de medicamentos, de derivación a especialistas y pruebas diagnósticas. Coopago y descatalogación de fármacos. Cierre de camas y reducción del periodo de internamiento hospitalario (posoperatorio, de convalecencia…). Recorte de medios en los centros de Salud en general y limitaciones en el acceso a los servicios de la población inmigrante, dificultades para la coordinación con otros servicios públicos, especialmente los sociales y educativos. 
