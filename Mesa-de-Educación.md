@@ -65,49 +65,49 @@ con ello destacamos como
 
 ## Que nos llevan a proponer los siguientes OBJETIVOS:
 
-1.	Reclamar a todas las instituciones con responsabilidad en educación en la ciudad, colaboración con el desarrollo del proyecto, marcándonos como objetivo final la incorporación, bajo el liderazgo del Ayuntamiento de nuestra ciudad, como miembro de la Asociación de Ciudades Educadoras.
+**1 Reclamar a todas las instituciones con responsabilidad en educación en la ciudad, colaboración con el desarrollo del proyecto, marcándonos como objetivo final la incorporación, bajo el liderazgo del Ayuntamiento de nuestra ciudad, como miembro de la Asociación de Ciudades Educadoras.**
 
-_Justificación: Las instituciones, los partidos y el personal técnico, como responsables de las escuelas, los equipamientos y los recursos educativos han de ponerse al servicio, e incluso liderar el desarrollo de proyectos que, como éste, pretenden movilizar a la ciudadanía para poner en el primer lugar de las prioridades de desarrollo, la educación y la formación de nuestra ciudadanía. _
+_Justificación: Las instituciones, los partidos y el personal técnico, como responsables de las escuelas, los equipamientos y los recursos educativos han de ponerse al servicio, e incluso liderar el desarrollo de proyectos que, como éste, pretenden movilizar a la ciudadanía para poner en el primer lugar de las prioridades de desarrollo, la educación y la formación de nuestra ciudadanía._
 
-2.	Hacer pública y mantener actualizada, con la ayuda de todos los implicados, una guía de equipamientos disponibles y de entidades que desarrollan programas formativos y/o educativos en nuestra ciudad.
+**2 Hacer pública y mantener actualizada, con la ayuda de todos los implicados, una guía de equipamientos disponibles y de entidades que desarrollan programas formativos y/o educativos en nuestra ciudad.**
 
 _Justificación: Una ciudad como la nuestra con tan poco espacio disponible debe saber aprovechar al máximo los recursos existentes. Obtener rentabilidad social de los espacios y entidades disponibles ha de ser una prioridad de administraciones y ciudadanía._
 
-3.	Desarrollar una base de datos de personas voluntarias dispuestas y disponibles para participar, organizar o colaborar en el desarrollo de acciones formativas y educativas en nuestra ciudad.
+**3 Desarrollar una base de datos de personas voluntarias dispuestas y disponibles para participar, organizar o colaborar en el desarrollo de acciones formativas y educativas en nuestra ciudad.**
 
-	_Justificación: Cualquier persona posee parcelas de información específica derivadas de su aprendizaje y experiencia, de su vida, que pueden ser útiles a sus vecinos. Hacer aflorar dichos conocimientos puede dar riqueza y solución a muchos requerimientos hoy no solventados; desperdiciar dicho conocimiento y posibilidad de actuación, un fracaso ciudadano._
+_Justificación: Cualquier persona posee parcelas de información específica derivadas de su aprendizaje y experiencia, de su vida, que pueden ser útiles a sus vecinos. Hacer aflorar dichos conocimientos puede dar riqueza y solución a muchos requerimientos hoy no solventados; desperdiciar dicho conocimiento y posibilidad de actuación, un fracaso ciudadano._
 
-4.	Procurar el establecimiento, con todas las instituciones y entidades que participan en la formación y la educación en nuestra ciudad, de un programa pactado de acciones prioritarias para ser eficaces a la hora de intentar solventar los problemas de formación y educación de nuestra ciudadanía: civismo, atención al fracaso escolar y los abandonos prematuros, inserción laboral, educación para el ocio, actividad física para la salud, uso de nuevas tecnologías,… 
+**4 Procurar el establecimiento, con todas las instituciones y entidades que participan en la formación y la educación en nuestra ciudad, de un programa pactado de acciones prioritarias para ser eficaces a la hora de intentar solventar los problemas de formación y educación de nuestra ciudadanía: civismo, atención al fracaso escolar y los abandonos prematuros, inserción laboral, educación para el ocio, actividad física para la salud, uso de nuevas tecnologías,…**
 
 _Justificación: Hemos de ser conscientes que todo no puede desarrollarse a la vez y por lo tanto, para evitar la frustración y los abandonos, se hace necesario marcar un camino común a recorrer._
 
-5.	Reclamar el aprovechamiento de los espacios, recursos y personas que pueden quedar libres, por la disminución de demandas, para favorecer los programas de proyectos en centros de experimentación educativa que puedan mejorar los niveles de calidad y actualización metodológica de los mismos.
+**5 Reclamar el aprovechamiento de los espacios, recursos y personas que pueden quedar libres, por la disminución de demandas, para favorecer los programas de proyectos en centros de experimentación educativa que puedan mejorar los niveles de calidad y actualización metodológica de los mismos.**
 
-_Justificación: La disminución de población y la falta de viviendas para jóvenes hace que disminuya la demanda de puestos escolares en nuestra ciudad, lo que a su vez hace que queden espacios libres y se produzcan desplazamientos de profesionales hacia otras localidades. _
+_Justificación: La disminución de población y la falta de viviendas para jóvenes hace que disminuya la demanda de puestos escolares en nuestra ciudad, lo que a su vez hace que queden espacios libres y se produzcan desplazamientos de profesionales hacia otras localidades._
 
 _Defendemos la idea de que, dadas las especiales características de nuestra ciudad (paro, alumnado fuera del sistema sin acabar estudios y disminución de población) se favorezca que equipos docentes, centros o AMPAs presenten proyectos innovadores que reutilicen esos espacios y/o personas que quedan sin uso en la ciudad, para mejorar la calidad de la educación que en ella se pueda ofrecer._
 
-6.	Dar espacio y voz a los ciudadanos y ciudadanas más jóvenes para que empiecen a ejercer responsabilidades en el ámbito público: proyectos de ciudad para que los desarrollen desde los centros educativos y que converjan en una solución común a un problema de la misma,  acciones a desarrollar en los espacios verdes, actuaciones educativas con quienes son más vulnerables (clases de apoyo, tutorización, …), adopción de monumentos por escuelas y centros educativos con el que asuman el compromiso de darlos a conocer, reclamar su cuidado y conservación,…
+**6 Dar espacio y voz a los ciudadanos y ciudadanas más jóvenes para que empiecen a ejercer responsabilidades en el ámbito público: proyectos de ciudad para que los desarrollen desde los centros educativos y que converjan en una solución común a un problema de la misma,  acciones a desarrollar en los espacios verdes, actuaciones educativas con quienes son más vulnerables (clases de apoyo, tutorización, …), adopción de monumentos por escuelas y centros educativos con el que asuman el compromiso de darlos a conocer, reclamar su cuidado y conservación,…**
 
-	_Justificación: Se trata de incorporar al personal más joven a constituirse como ciudadanía activa y a contribuir en el desarrollo de la ciudad para hacerla propia._
+_Justificación: Se trata de incorporar al personal más joven a constituirse como ciudadanía activa y a contribuir en el desarrollo de la ciudad para hacerla propia._
 
-7.	Reforzar los programas de formación profesional dual y programas alternativos específicos a la educación formal, de forma que permitan la reincorporación a la formación de quienes han abandonado el sistema reglado y están en situación de “ni estudian ni trabajan”.
+**7 Reforzar los programas de formación profesional dual y programas alternativos específicos a la educación formal, de forma que permitan la reincorporación a la formación de quienes han abandonado el sistema reglado y están en situación de “ni estudian ni trabajan”.**
 
-	_Justificación: El actual panorama laboral exige a quienes demandan empleo una formación y especialización tal que dificulta la incorporación de las personas que ni siquiera poseen la formación básica, e incluso de quienes no acreditan una formación discriminante. La educación formal fracasa en quienes no ven esa perspectiva y se retiran del sistema antes de lograr ser competentes para el empleo. Reincorporar a estas personas con modelos de aprendizaje más prácticos y asociados a la empleabilidad prevista puede ser un acicate para su participación._
+_Justificación: El actual panorama laboral exige a quienes demandan empleo una formación y especialización tal que dificulta la incorporación de las personas que ni siquiera poseen la formación básica, e incluso de quienes no acreditan una formación discriminante. La educación formal fracasa en quienes no ven esa perspectiva y se retiran del sistema antes de lograr ser competentes para el empleo. Reincorporar a estas personas con modelos de aprendizaje más prácticos y asociados a la empleabilidad prevista puede ser un acicate para su participación._
 
-8.	Poner en marcha, con la colaboración de las AMPAS, programas y recursos dirigidos a las familias para ayudarlas a implicarse en la formación y la educación de sus hijos e hijas desde valores ciudadanos.
+**8 Poner en marcha, con la colaboración de las AMPAS, programas y recursos dirigidos a las familias para ayudarlas a implicarse en la formación y la educación de sus hijos e hijas desde valores ciudadanos.**
 
-	_Justificación: Observamos con demasiada frecuencia la inhibición y falta de compromiso de las familias con la educación, creemos que en la mayoría de los casos por la falta de procedimientos de actuación y el apoyo de profesionales que dirijan la tarea que se les reclama._
+_Justificación: Observamos con demasiada frecuencia la inhibición y falta de compromiso de las familias con la educación, creemos que en la mayoría de los casos por la falta de procedimientos de actuación y el apoyo de profesionales que dirijan la tarea que se les reclama._
 
-9.	Reclamar a las instituciones la incentivación del compromiso ciudadano con la educación a través de la creación de una “tarjeta de acción ciudadana” que proponga beneficios y tarifas preferenciales en actividades culturales y deportivas para los que la posean.
+**9 Reclamar a las instituciones la incentivación del compromiso ciudadano con la educación a través de la creación de una “tarjeta de acción ciudadana” que proponga beneficios y tarifas preferenciales en actividades culturales y deportivas para los que la posean.**
 
-	_Justificación: Favorecer la acción ciudadana es una forma de comprometer con la ciudad a sus habitantes, a la vez que favorece la ciudadanía activa y permite generar redes y bases de datos de colaboradores con las acciones que se busca desarrollar._
+_Justificación: Favorecer la acción ciudadana es una forma de comprometer con la ciudad a sus habitantes, a la vez que favorece la ciudadanía activa y permite generar redes y bases de datos de colaboradores con las acciones que se busca desarrollar._
 
-10.	Propiciar un Plan de Actuación de nuestra ciudad para acercar la Universidad de Cádiz a ella, y a la vez igualmente propiciar que la Universidad de Cádiz desarrolle un Plan de acercamiento con la Ciudad.
+**10 Propiciar un Plan de Actuación de nuestra ciudad para acercar la Universidad de Cádiz a ella, y a la vez igualmente propiciar que la Universidad de Cádiz desarrolle un Plan de acercamiento con la Ciudad.**
 
-	_Justificación: Es necesario que el Ayuntamiento asuma un claro compromiso para hacer atractiva la ciudad a la Universidad de Cádiz (equipamientos, recursos, transportes, patrimonio,…) facilitando la vuelta de estudiantes y titulaciones a la misma. A la vez es necesario reclamar a la Universidad de Cádiz una clara apuesta por el desarrollo de la ciudad, incorporando a esta en sus planes prioritarios de investigación, favoreciendo la actividad cultural de los ciudadanos y ciudadanas, poniendo sus espacios y recursos a disposición de la ciudad para su mejor desarrollo y progreso._
+_Justificación: Es necesario que el Ayuntamiento asuma un claro compromiso para hacer atractiva la ciudad a la Universidad de Cádiz (equipamientos, recursos, transportes, patrimonio,…) facilitando la vuelta de estudiantes y titulaciones a la misma. A la vez es necesario reclamar a la Universidad de Cádiz una clara apuesta por el desarrollo de la ciudad, incorporando a esta en sus planes prioritarios de investigación, favoreciendo la actividad cultural de los ciudadanos y ciudadanas, poniendo sus espacios y recursos a disposición de la ciudad para su mejor desarrollo y progreso._
 
-11.	Promover la creación de un FORO LOCAL POR LA EDUCACIÓN, como la vía más adecuada de coordinación y priorización de  lo que se hace necesario para nuestra ciudad en materia educativa.
+**11 Promover la creación de un FORO LOCAL POR LA EDUCACIÓN, como la vía más adecuada de coordinación y priorización de  lo que se hace necesario para nuestra ciudad en materia educativa.**
 
 _Justificación: Si logramos que todas las acciones y las entidades que de ellas participan, coordinen las mismas y establezcan las prioridades de actuación estaremos logrando eficacia y eficiencia en los recursos y en los esfuerzos._
 
