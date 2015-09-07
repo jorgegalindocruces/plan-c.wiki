@@ -242,13 +242,11 @@ Desarrollo de los terrenos de Altadis,  definiendo claramente los usos,  abandon
 1. **Equipamientos y dotaciones:** Los equipamientos deben servir a la bahía y al resto de la provincia.  Para la ciudad es importante mantener el estatus de capitalidad, por tanto una apuesta clara por no perder más equipamientos provinciales. 
 Utilizar el patrimonio histórico artístico de la ciudad como fomento de empleo.
 Plan Integral de Uso y Gestión de los Castillos y Baluartes de la ciudad. Conservación de la muralla. Eliminación paulatina de “los bloques “, sustituyéndolos por sistemas mas modernos de protección. 
-* Constitución de los Depósitos de Tabaco, como equipamiento central de la ciudad, no dedicado únicamente a espacio expositivo o para eventos lúdicos. Utilización como recinto ferial y como factoría para la innovación y las industrias culturales, las empresas creativas, de Internet y del ámbito de la comunicación y el comercio electrónico. Hay suelo suficiente para crear un espacio que cree empleo y que atraiga inversiones procedentes de colectivos fundamentalmente culturales que dinamizan las ciudades en las que se ubican.
-* Construcción de cines de verano.
-* Equipamiento sociocultural Chalet de San Luis.
-* Plan Director de Instalaciones Deportivas y uso de las de los colegios como instalaciones abiertas al ciudadano por las tardes con un centro coordinador de actividades. Aumento de las instalaciones deportivas: nuevos pabellones Bda. de la Paz-Cerro del Moro y Chinchorros-San Jose.
+Constitución de los Depósitos de Tabaco, como equipamiento central de la ciudad, no dedicado únicamente a espacio expositivo o para eventos lúdicos. Utilización como recinto ferial y como factoría para la innovación y las industrias culturales, las empresas creativas, de Internet y del ámbito de la comunicación y el comercio electrónico. Hay suelo suficiente para crear un espacio que cree empleo y que atraiga inversiones procedentes de colectivos fundamentalmente culturales que dinamizan las ciudades en las que se ubican.
+Construcción de cines de verano.
+Equipamiento sociocultural Chalet de San Luis.
+Plan Director de Instalaciones Deportivas y uso de las de los colegios como instalaciones abiertas al ciudadano por las tardes con un centro coordinador de actividades. Aumento de las instalaciones deportivas: nuevos pabellones Bda. de la Paz-Cerro del Moro y Chinchorros-San Jose.
 
 1. **Universidad.** Apuesta clara por la Universidad. Especialización de la Bahía, en Cadiz debe consolidarse el campus Sanitario, Educativo y Empresarial, y en el Campus de Puerto Real la rama científica técnica. Dar a Valcárcel: uso universitario y residencia de estudiante.
-
-* Facultad de Ciencias de la Educación en el conjunto de edificios: Olivillo-Náutica-Escuela de Enfermería- Ingenieros. Creación de la facultad de Psicología. 
-
-* Reorganización de las residencias universitarias, apertura de Beato Diego, abriéndolo a otros colectivos universitarios como Erasmus, profesores invitados...etc. 
+Facultad de Ciencias de la Educación en el conjunto de edificios: Olivillo-Náutica-Escuela de Enfermería- Ingenieros. Creación de la facultad de Psicología. 
+Reorganización de las residencias universitarias, apertura de Beato Diego, abriéndolo a otros colectivos universitarios como Erasmus, profesores invitados...etc. 
