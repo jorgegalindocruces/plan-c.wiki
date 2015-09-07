@@ -168,9 +168,7 @@
 
 # OBJETIVOS Y HERRAMIENTAS
 
-1. En general, el primer objetivo consistiría en la realización de un planeamiento urbanístico justificado que tuviera en cuenta la situación actual, que realizara propuestas realistas que den respuestas a esta situación y que diseñaran un modelo de ciudad atractiva y con futuro. 
-
-1. Un modelo de ciudad basada en El conocimiento, la educación, el hecho cultural, la sostenibilidad, el desarrollo social, la inclusión, la identidad, la diversidad, la innovación, la igualdad de oportunidades, la responsabilidad y la economía social 
+1. En general, el primer objetivo consistiría en la realización de un planeamiento urbanístico justificado que tuviera en cuenta la situación actual, que realizara propuestas realistas que den respuestas a esta situación y que diseñaran un modelo de ciudad atractiva y con futuro. Un modelo de ciudad basada en El conocimiento, la educación, el hecho cultural, la sostenibilidad, el desarrollo social, la inclusión, la identidad, la diversidad, la innovación, la igualdad de oportunidades, la responsabilidad y la economía social 
 
 1. Estas respuestas deberían tener su ámbito en la Ciudad-Bahía, por lo que es exigible un ejercicio de entendimiento global entre las distintas Administraciones, empleando para ello los recursos públicos y los privados en justo equilibrio de cargas y beneficios, superando antagonismos estériles.
 
@@ -203,7 +201,9 @@
 
 1. Incentivar el  potencial que presentan las azoteas del casco histórico ante la ausencia de espacios en la ciudad, convirtiendo algunas de ellas a través de una normativa adecuada en espacios libres. Incluyendo la potenciación de su uso como generadores energéticos con colectores solares de agua caliente y paneles fotovoltaicos.
 
-1. Utilización provisional de los espacios urbanos y equipamientos  vacíos y desatendidos por la administración, con acceso a colectivos y empresas para sus usos de forma transparente y en igualdad de condiciones. 
+1. Utilización provisional de los espacios urbanos y equipamientos  vacíos y desatendidos por la administración, con acceso a colectivos y empresas para sus usos de forma transparente y en igualdad de condiciones.
+
+1. Diseño de caminos escolares. Fomentando la participación activa de la comunidad escolar con el fin de lograr una mejora tanto de la movilidad como del desarrollo infantil promoviendo la autonomía infantil y el conocimiento de la ciudad por parte del alumnado 
 
 ## M2 VIVIENDA 
 
