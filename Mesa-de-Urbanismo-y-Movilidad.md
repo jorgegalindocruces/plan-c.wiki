@@ -249,8 +249,8 @@ Equipamiento sociocultural Chalet de San Luis.
 Plan Director de Instalaciones Deportivas y uso de las de los colegios como instalaciones abiertas al ciudadano por las tardes con un centro coordinador de actividades. 
 Aumento de las instalaciones deportivas: nuevos pabellones Bda. de la Paz-Cerro del Moro y Chinchorros-San Jose.
 
-1. **Universidad. **Apuesta clara por la Universidad. Especialización de la Bahía, en Cadiz debe consolidarse el campus Sanitario, Educativo y Empresarial, y en el Campus de Puerto Real la rama científica técnica. Dar a Valcárcel: uso universitario y residencia de estudiante.
+1. **Universidad.** Apuesta clara por la Universidad. Especialización de la Bahía, en Cadiz debe consolidarse el campus Sanitario, Educativo y Empresarial, y en el Campus de Puerto Real la rama científica técnica. Dar a Valcárcel: uso universitario y residencia de estudiante.
 
-Facultad de Ciencias de la Educación en el conjunto de edificios: Olivillo-Náutica-Escuela de Enfermería- Ingenieros. Creación de la facultad de Psicología. 
+* Facultad de Ciencias de la Educación en el conjunto de edificios: Olivillo-Náutica-Escuela de Enfermería- Ingenieros. Creación de la facultad de Psicología. 
 
-Reorganización de las residencias universitarias, apertura de Beato Diego, abriéndolo a otros colectivos universitarios como Erasmus, profesores invitados...etc. 
+* Reorganización de las residencias universitarias, apertura de Beato Diego, abriéndolo a otros colectivos universitarios como Erasmus, profesores invitados...etc. 
