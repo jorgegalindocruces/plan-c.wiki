@@ -168,7 +168,7 @@
 
 # OBJETIVOS Y HERRAMIENTAS
 
-1. En general, el primer objetivo consistiría en la realización de un planeamiento urbanístico justificado que tuviera en cuenta la situación actual, que realizara propuestas realistas que den respuestas a esta situación y que diseñaran un modelo de ciudad atractiva y con futuro. Un modelo de ciudad basada en El conocimiento, la educación, el hecho cultural, la sostenibilidad, el desarrollo social, la inclusión, la identidad, la diversidad, la innovación, la igualdad de oportunidades, la responsabilidad y la economía social 
+1. En general, el primer objetivo consistiría en contar a medio plazo con un planeamiento urbanístico justificado que tuviera en cuenta la situación actual, que realizara propuestas realistas que den respuestas a esta situación y que diseñaran un modelo de ciudad atractiva y con futuro. Un modelo de ciudad basada en El conocimiento, la educación, el hecho cultural, la sostenibilidad, el desarrollo social, la inclusión, la identidad, la diversidad, la innovación, la igualdad de oportunidades, la responsabilidad y la economía social 
 
 1. Estas respuestas deberían tener su ámbito en la Ciudad-Bahía, por lo que es exigible un ejercicio de entendimiento global entre las distintas Administraciones, empleando para ello los recursos públicos y los privados en justo equilibrio de cargas y beneficios, superando antagonismos estériles.
 
@@ -209,7 +209,7 @@
 
 1. Obligar a garantizar desde la Administración el Derecho y el Acceso a una Vivienda Digna, prioritariamente a los gaditanos en riesgo de exclusión social. Para ello se deben ejercer las competencias que emanan de la legislación, la Junta de Andalucía debería desarrollar el Plan de Vivienda y el Ayuntamiento por su parte realizar el plan municipal de vivienda que derive de este plan autonómico.
 
-1. Realizar un verdadero registro de solares y fincas y viviendas vacías por causas especulativas, estableciendo los parámetros adecuados que definan las características de cada situación. No podemos seguir escudándonos en que no existe un reglamento que desarrolla la ley de haciendas locales para el desarrollo de herramientas en este sentido.
+1. Realizar un verdadero registro de solares y fincas vacías por causas especulativas, estableciendo los parámetros adecuados que definan las características de cada situación. No podemos seguir escudándonos en que no existe un reglamento que desarrolla la ley de haciendas locales para el desarrollo de herramientas en este sentido.
 
 1. Incremento del tipo del impuesto de Bienes inmuebles sobre las fincas que estuvieran dentro de este registro. Y rebajas en aquellas que los propietarios pongan en el mercado para su alquiler.
 
@@ -225,45 +225,30 @@
 
 ## M3 SUELO PRODUCTIVO Y EQUIPAMIENTOS 
 
-1. Las épocas de esplendor y bonanza de la ciudad han estado relacionadas con su condición marítima, por lo que parece atinado estudiar todas aquellas actividades relacionadas con el mismo susceptibles de generar actividad económica. Ro-ro Canarias, cruceros, actividades naútico-deportivas, astilleros artesanales, etc.
+1. **Puerto**. Las épocas de esplendor y bonanza de la ciudad han estado relacionadas con su condición marítima, por lo que parece atinado estudiar todas aquellas actividades relacionadas con el mismo susceptibles de generar actividad económica. Ro-ro Canarias, cruceros, actividades naútico-deportivas, astilleros artesanales, etc.
+Apertura del muelle de Cádiz a la ciudad por medio de la especialización de la dársena de Cádiz en torno al programa comercial de pasajeros, uso deportivo, pesquero, áreas de  astilleros artesanales y especializados en la reparación de cruceros. Integración a la ciudad por medio de cesión de espacios portuarios.a la misma haciendo una transición ciudad-puerto resolviendo las necesidades de espacios libres polivalentes que ahora mismo tiene la ciudad.
+Los usos náuticos deportivos son susceptibles de ampliación, asignando a este uso parte del espacio que actualmente ocupan los contenedores del muelle Reina Sofía. Se impone continuar potenciando, como actividad económica, el desarrollo de actividades náuticas: puerto deportivo en todo el frente de la Barriada de la Paz. Son usos a considerar en la asignación de espacio en el dominio portuario de la ciudad:
+Las actividades terciarias, equipamientos y dotaciones en los suelos que se liberen tras la puesta en funcionamiento de la nueva terminal de contenedores.. Configurándose como un gran espacio relacionado con el ocio y el turismo, conectado con el muelle de cruceros del propio puerto y posibilitando la apertura de hoteles. Atrayendo también  a la ciudad a ciudadanos con capacidad de gasto
+Introducción de la industria de construcción y mantenimiento de las embarcaciones recreativas dentro del plan de usos
+Previsión de suelo en el nuevo relleno portuario, para el reciclado ecológico de buques, una industria incipiente y floreciente en países europeos, siendo la bahía un hinterland idóneo para encontrar mano de obra especializada. 
 
-1. Apertura del muelle de Cádiz a la ciudad por medio de la especialización de la dársena de Cádiz en torno al programa comercial de pasajeros, uso deportivo, pesquero, áreas de y astilleros artesanales y especializados en la reparación de cruceros. Integración a la ciudad por medio de cesión de espacios portuarios.a la misma haciendo una transición ciudad-puerto resolviendo las necesidades de espacios libres polivalentes que ahora mismo tiene la ciudad.
+1. **Comercio.** La época de mayor prosperidad del comercio en la ciudad se produce cuando su actividad satisfacía a unos consumidores allende de la misma. Por tanto, el relanzamiento de la actividad comercial tiene que plantearse en el ámbito del área metropolitana. Incidiendo en la facilidad para la accesibilidad a la misma con un transporte público metropolitano eficaz
+El futuro pasa por el comercio electrónico. Internet se ha convertido en una tienda abierta todo el día, creciendo a pasos agigantados la facturación de las compras de productos y servicios a través de Internet. Actualmente el 70% de los hogares españoles tiene acceso a Internet, sin embargo la media de personas que utilizan este medio para comprar aún es baja en España. La venta por Internet es una evolución de la venta por catálogo. Los obstáculos a vencer en la expansión de este sistema están relacionados con el posible uso fraudulento de la tarjeta de crédito y los costes de envío.
 
-1. Los usos náuticos deportivos son susceptibles de ampliación, asignando a este uso parte del espacio que actualmente ocupan los contenedores del muelle Reina Sofía. Se impone continuar potenciando, como actividad económica, el desarrollo de actividades náuticas: puerto deportivo en todo el frente de la Barriada de la Paz. Son usos a considerar en la asignación de espacio en el dominio portuario de la ciudad.
+1. **Zona Franca.** La existencia de una Zona Franca y un acceso portuario son ventajas competitivas que pueden servir de atractivo para el desarrollo de esta modalidad comercial. Implantación de industria limpia, más fácil de fidelizar e incluso generadora de un mayor número de puestos de trabajo que la puesta en uso de grandes industrias.
+Reordenación integral del recinto exterior de la Zona Franca, constituyéndolo como un centro metropolitano de negocios, compatibilizar con usos comerciales especializados agrupados por sectores: nuevas tecnologías, equipamiento nautico, textil, bricolaje, la venta de equipamiento de casa..etc. Creación de naves y locales nido para instalación de pequeñas empresas que a través del asociacionismo consigan dimensión y con esto la posibilidad de exportación de productos y servicios 
+Desarrollo de los terrenos de Altadis,  definiendo claramente los usos,  abandono de la idea de la instalación de la Ciudad de la Justicia. Lo lógico es no restar metros al proyecto industrial de ciudad.
 
-1. Las actividades terciarias, equipamientos y dotaciones en los suelos que se liberen tras la puesta en funcionamiento de la nueva terminal de contenedores.. Configurándose como un gran espacio relacionado con el ocio y el turismo, conectado con el muelle de cruceros del propio puerto y posibilitando la apertura de hoteles. Atrayendo también  a la ciudad a ciudadanos con capacidad de gasto.
+1. **Equipamientos y dotaciones:** Los equipamientos deben servir a la bahía y al resto de la provincia.  Para la ciudad es importante mantener el estatus de capitalidad, por tanto una apuesta clara por no perder más equipamientos provinciales. 
+Utilizar el patrimonio histórico artístico de la ciudad como fomento de empleo.
+Plan Integral de Uso y Gestión de los Castillos y Baluartes de la ciudad. Conservación de la muralla. Eliminación paulatina de “los bloques “, sustituyéndolos por sistemas mas modernos de protección. 
 
-1. Introducción de la industria de construcción y mantenimiento de las embarcaciones recreativas dentro del plan de usos.
+Constitución de los Depósitos de Tabaco, como equipamiento central de la ciudad, no dedicado únicamente a espacio expositivo o para eventos lúdicos. Utilización como recinto ferial y como factoría para la innovación y las industrias culturales, las empresas creativas, de Internet y del ámbito de la comunicación y el comercio electrónico. Hay suelo suficiente para crear un espacio que cree empleo y que atraiga inversiones procedentes de colectivos fundamentalmente culturales que dinamizan las ciudades en las que se ubican.
+Construcción de cines de verano.
+Equipamiento sociocultural Chalet de San Luis.
+Plan Director de Instalaciones Deportivas y uso de las de los colegios como instalaciones abiertas al ciudadano por las tardes con un centro coordinador de actividades. 
+Aumento de las instalaciones deportivas: nuevos pabellones Bda. de la Paz-Cerro del Moro y Chinchorros-San Jose.
 
-1. Previsión de suelo en el nuevo relleno portuario, para el reciclado ecológico de buques, una industria incipiente y floreciente en países europeos, siendo la bahía un hinterland idóneo para encontrar mano de obra especializada. 
-1. La época de mayor prosperidad del comercio en la ciudad se produce cuando su actividad satisfacía a unos consumidores allende de la misma. Por tanto, el relanzamiento de la actividad comercial tiene que plantearse en el ámbito del área metropolitana. Incidiendo en la facilidad para a accesibilidad a la misma con un transporte público metropolitano eficaz.
-
-1. El futuro pasa por el comercio electrónico. Internet se ha convertido en una tienda abierta todo el día, creciendo a pasos agigantados la facturación de las compras de productos y servicios a través de Internet. Actualmente el 70% de los hogares españoles tiene acceso a Internet, sin embargo la media de personas que utilizan este medio para comprar aún es baja en España. La venta por Internet es una evolución de la venta por catálogo. Los obstáculos a vencer en la expansión de este sistema están relacionados con el posible uso fraudulento de la tarjeta de crédito y los costes de envío.
-
-1. La existencia de una Zona Franca y un acceso portuario son ventajas competitivas que pueden servir de atractivo para el desarrollo de esta modalidad comercial. Implantación de industria limpia, más fácil de fidelizar e incluso generadora de un mayor número de puestos de trabajo que la puesta en uso de grandes industrias.
-
-1. Reordenación integral del recinto exterior de la Zona Franca, constituyéndolo como un centro metropolitano de negocios, compatibilizar con usos comerciales especializados agrupados por sectores: nuevas tecnologías, equipamiento nautico, textil, bricolaje, la venta de equipamiento de casa..etc. Creación de naves y locales nido para instalación de pequeñas empresas que a través del asociacionismo consigan dimensión y con esto la posibilidad de exportación de productos y servicios 
-
-1. Desarrollo de los terrenos de Altadis,  definiendo claramente los usos,  abandono de la idea de la instalación de la Ciudad de la Justicia. Lo lógico es no restar metros al proyecto industrial de ciudad.
-
-1. Equipamientos y dotaciones: Los equipamientos deben servir a la bahía y al resto de la provincia.  Para la ciudad es importante mantener el estatus de capitalidad, por tanto una apuesta clara por no perder más equipamientos provinciales. 
-
-1. Utilizar el patrimonio histórico artístico de la ciudad como fomento de empleo.
-
-1. Plan Integral de Uso y Gestión de los Castillos y Baluartes de la ciudad. Conservación de la muralla. Eliminación paulatina de “los bloques “, sustituyéndolos por sistemas mas modernos de protección. 
-
-1. Construcción de cines de verano.
-
-1. Constitución de los Depósitos de Tabaco, como equipamiento central de la ciudad, no dedicado únicamente a espacio expositivo o para eventos lúdicos. Utilización como recinto ferial y como factoría para la innovación y las industrias culturales, las empresas creativas, de Internet y del ámbito de la comunicación y el comercio electrónico. Hay suelo suficiente para crear un espacio que cree empleo y que atraiga inversiones procedentes de colectivos fundamentalmente culturales que dinamizan las ciudades en las que se ubican.
-
-1. Equipamiento sociocultural Chalet de San Luis.
-
-1. Apuesta clara por la Universidad. Especialización de la Bahía, en Cadiz debe consolidarse el campus Sanitario, Educativo y Empresarial, y en el Campus de Puerto Real la rama científica técnica. Dar a Valcárcel: uso universitario y residencia de estudiante.
-
+1. **Universidad. **Apuesta clara por la Universidad. Especialización de la Bahía, en Cadiz debe consolidarse el campus Sanitario, Educativo y Empresarial, y en el Campus de Puerto Real la rama científica técnica. Dar a Valcárcel: uso universitario y residencia de estudiante.
 1. Facultad de Ciencias de la Educación en el conjunto de edificios: Olivillo-Náutica-Escuela de Enfermería- Ingenieros. Creación de la facultad de Psicología. 
-
-1. Reorganización de las residencias universitarias, apertura de Beato Diego, abriendolo a otros colectivos universitarios como Erasmus, profesores invitados...etc. 
-
-1. Plan Director de Instalaciones Deportivas y uso de las de los colegios como instalaciones abiertas al ciudadano por las tardes con un centro coordinador de actividades. 
-
-1. Aumento de las instalaciones deportivas: nuevos pabellones Bda. de la Paz-Cerro del Moro y Chinchorros-San Jose.
+1. Reorganización de las residencias universitarias, apertura de Beato Diego, abriéndolo a otros colectivos universitarios como Erasmus, profesores invitados...etc. 
